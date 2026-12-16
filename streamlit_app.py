@@ -359,7 +359,7 @@ st.caption("Bundesweite Prüfung über alle 21 Steuerberaterkammern nach Name/Ka
 with st.form("search_form"):
     col1, col2, col3 = st.columns([2.2, 1, 1.4])
     with col1:
-        name_input = st.text_input("Name oder Kanzlei", placeholder="z. B. Suat Göydeniz")
+        name_input = st.text_input("Name oder Kanzlei", placeholder="z. B. Max Mustermann")
     with col2:
         plz_input = st.text_input("PLZ", placeholder="z. B. 10789")
     with col3:
