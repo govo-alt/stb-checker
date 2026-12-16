@@ -1,2 +1,1 @@
 streamlit
-playwright==1.49.1
